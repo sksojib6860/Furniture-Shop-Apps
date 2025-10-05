@@ -1,6 +1,4 @@
 # furniture_shop_ui
-# furniture_shop_ui
-
 A new Flutter project.
 
 ## Getting Started
